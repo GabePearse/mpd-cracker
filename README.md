@@ -24,6 +24,7 @@ For each numbered page in a sequence:
 
 - Python 3.9+
 - Playwright for Python
+- WideVine Proxy Extension
 - A Chromium/Chrome browser running with remote debugging enabled
 - A browser context that already contains:
   - the target website page
